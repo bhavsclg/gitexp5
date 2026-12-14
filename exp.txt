@@ -1,3 +1,4 @@
 Initial content
-Remote change 1
+Remote change 1 HEAD
 Remote change 2
+local change 2 0bf0db2 (Local update 2)
